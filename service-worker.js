@@ -1,4 +1,4 @@
-const CACHE_NAME = "imposteur-cache-v6";
+const CACHE_NAME = "imposteur-cache-v7";
 const ASSETS_TO_CACHE = [
   "./",
   "./index.html",
@@ -46,18 +46,21 @@ self.addEventListener("activate", (event) => {
   self.clients.claim();
 });
 
-// Interception des requêtes réseaux
+// Interception des requêtes réseaux (Stratégie Network First pour toujours charger la dernière version)
 self.addEventListener("fetch", (event) => {
   event.respondWith(
-    caches.match(event.request).then((cachedResponse) => {
-      // Retourne la ressource du cache si elle existe, sinon fait une requête réseau
-      if (cachedResponse) {
-        return cachedResponse;
-      }
-      return fetch(event.request).catch(() => {
-        // Optionnel : Gestion des erreurs offline
-        console.log("[Service Worker] Ressource non trouvée hors-ligne :", event.request.url);
-      });
-    })
+    fetch(event.request)
+      .then((networkResponse) => {
+        if (networkResponse && networkResponse.status === 200 && event.request.method === "GET" && event.request.url.startsWith("http")) {
+          const responseToCache = networkResponse.clone();
+          caches.open(CACHE_NAME).then((cache) => {
+            cache.put(event.request, responseToCache);
+          });
+        }
+        return networkResponse;
+      })
+      .catch(() => {
+        return caches.match(event.request);
+      })
   );
 });
