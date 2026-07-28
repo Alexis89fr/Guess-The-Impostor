@@ -67,7 +67,7 @@ export class HomeScreen {
         </div>
 
         <footer style="margin-top: auto; font-size: 0.8rem; color: var(--text-muted);">
-          ${this.t("footer")} • v1.1.0 (PWA)
+          ${this.t("footer")} • v1.1.1 (PWA)
         </footer>
       </div>
     `;
