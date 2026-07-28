@@ -41,29 +41,67 @@ class AudioSynthesizer {
   }
 
   /**
-   * Son 1 : Clic d'interface doux (pop rond basse fréquence)
+   * Son 1 : Clic d'interface ultra doux (pop rond feutré basse fréquence)
    */
   playClick() {
     try {
       const masterGain = this.createMasterGain();
+      const now = this.ctx.currentTime;
       const osc = this.ctx.createOscillator();
       const gain = this.ctx.createGain();
 
       osc.type = "sine";
-      // Fréquence basse et douce
-      osc.frequency.setValueAtTime(180, this.ctx.currentTime);
-      osc.frequency.exponentialRampToValueAtTime(70, this.ctx.currentTime + 0.08);
+      // Fréquence basse, ronde et feutrée
+      osc.frequency.setValueAtTime(160, now);
+      osc.frequency.exponentialRampToValueAtTime(100, now + 0.06);
 
-      gain.gain.setValueAtTime(0.08, this.ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + 0.08);
+      // Attaque et chute ultra-douces pour éliminer tout son sec
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.03, now + 0.006);
+      gain.gain.exponentialRampToValueAtTime(0.0005, now + 0.06);
 
       osc.connect(gain);
       gain.connect(masterGain);
 
-      osc.start();
-      osc.stop(this.ctx.currentTime + 0.09);
+      osc.start(now);
+      osc.stop(now + 0.07);
     } catch (e) {
       console.warn("Échec de lecture audio Click", e);
+    }
+  }
+
+  /**
+   * Son de transition doux lors du changement de thème visuel
+   */
+  playThemeSwitch() {
+    try {
+      const masterGain = this.createMasterGain();
+      const now = this.ctx.currentTime;
+
+      // Deux petites notes feutrées et harmonieuses (Do -> Mi)
+      const osc1 = this.ctx.createOscillator();
+      const osc2 = this.ctx.createOscillator();
+      const gain = this.ctx.createGain();
+
+      osc1.type = "sine";
+      osc2.type = "sine";
+      osc1.frequency.setValueAtTime(523.25, now); // C5
+      osc2.frequency.setValueAtTime(659.25, now + 0.04); // E5
+
+      gain.gain.setValueAtTime(0.001, now);
+      gain.gain.linearRampToValueAtTime(0.025, now + 0.04);
+      gain.gain.exponentialRampToValueAtTime(0.0005, now + 0.15);
+
+      osc1.connect(gain);
+      osc2.connect(gain);
+      gain.connect(masterGain);
+
+      osc1.start(now);
+      osc2.start(now + 0.04);
+      osc1.stop(now + 0.12);
+      osc2.stop(now + 0.16);
+    } catch (e) {
+      console.warn("Échec de lecture audio ThemeSwitch", e);
     }
   }
 

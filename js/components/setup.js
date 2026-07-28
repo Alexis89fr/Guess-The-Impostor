@@ -483,11 +483,13 @@ export class SetupScreen {
 
         const chk = card.querySelector("input[type='checkbox']");
         chk.checked = !chk.checked;
+        audio.playClick();
         this.toggleTheme(card, chk.checked);
       });
 
       const chk = card.querySelector("input[type='checkbox']");
       chk.addEventListener("change", () => {
+        audio.playClick();
         this.toggleTheme(card, chk.checked);
       });
     });

@@ -32,7 +32,8 @@ export class SettingsScreen {
         themeViolet: "Violet",
         themeEmerald: "Émeraude",
         themeAmber: "Ambre",
-        themeCyberpunk: "Cyberpunk"
+        themeCyberpunk: "Cyberpunk",
+        themeLight: "Clair ☀️"
       },
       en: {
         title: "Settings",
@@ -43,7 +44,8 @@ export class SettingsScreen {
         themeViolet: "Purple",
         themeEmerald: "Emerald",
         themeAmber: "Amber",
-        themeCyberpunk: "Cyberpunk"
+        themeCyberpunk: "Cyberpunk",
+        themeLight: "Light ☀️"
       }
     };
     return dict[lang][key] || key;
@@ -116,6 +118,10 @@ export class SettingsScreen {
                 <div class="theme-color-preview" style="background: linear-gradient(135deg, #ff0055 0%, #00ffcc 100%);"></div>
                 <span class="theme-name-label">${this.t("themeCyberpunk")}</span>
               </div>
+              <div class="theme-card ${this.state.theme === "light" ? "active" : ""}" data-theme="light">
+                <div class="theme-color-preview" style="background: linear-gradient(135deg, #ffffff 0%, #cbd5e1 100%); border: 1px solid #94a3b8;"></div>
+                <span class="theme-name-label">${this.t("themeLight")}</span>
+              </div>
             </div>
           </div>
         </div>
@@ -147,7 +153,7 @@ export class SettingsScreen {
     });
 
     slider.addEventListener("change", () => {
-      audio.playClick(); // Jouer un petit clic test à la fin du déplacement
+      audio.playClick(); // Jouer un petit clic test doux à la fin du déplacement
     });
 
     // Choix de la langue
@@ -177,7 +183,7 @@ export class SettingsScreen {
         const theme = card.dataset.theme;
         if (this.state.theme !== theme) {
           this.state.theme = theme;
-          audio.playClick();
+          audio.playThemeSwitch();
           
           // Mettre à jour l'état visuel actif localement
           themeCards.forEach(c => c.classList.remove("active"));

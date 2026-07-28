@@ -60,7 +60,8 @@ class App {
       violet: "#0d0e12",
       emerald: "#061f18",
       amber: "#241403",
-      cyberpunk: "#040508"
+      cyberpunk: "#040508",
+      light: "#ffffff"
     };
     const metaTheme = document.querySelector('meta[name="theme-color"]');
     if (metaTheme) {
