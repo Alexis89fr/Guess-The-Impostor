@@ -248,7 +248,11 @@ export const themesData = {
       { wordA: "Tyrion", wordB: "Varys" },
       { wordA: "Marcheur Blanc", wordB: "Dragon" },
       { wordA: "Le Mur", wordB: "Le Trône de Fer" },
-      { wordA: "Arya", wordB: "Sansa" }
+      { wordA: "Arya", wordB: "Sansa" },
+      { wordA: "Targaryen", wordB: "Baratheon" },
+      { wordA: "Aiguille (Needle)", wordB: "Grand-Griffe (Longclaw)" },
+      { wordA: "Verre de dragon (Obsidienne)", wordB: "Acier Valyrien" },
+      { wordA: "Bran Stark", wordB: "Rickon Stark" }
     ]
   },
   breaking_bad: {
@@ -261,7 +265,11 @@ export const themesData = {
       { wordA: "Hank Schrader", wordB: "Steve Gomez" },
       { wordA: "Mike Ehrmantraut", wordB: "Jonathan Banks" },
       { wordA: "Albuquerque", wordB: "El Paso" },
-      { wordA: "Blue Meth", wordB: "Méthylamine" }
+      { wordA: "Blue Meth", wordB: "Méthylamine" },
+      { wordA: "Skyler White", wordB: "Marie Schrader" },
+      { wordA: "Saul Goodman", wordB: "Badger" },
+      { wordA: "Vamonos Pest", wordB: "A1A Car Wash" },
+      { wordA: "Hector Salamanca", wordB: "Don Eladio" }
     ]
   },
   better_call_saul: {
@@ -272,7 +280,13 @@ export const themesData = {
       { wordA: "Howard Hamlin", wordB: "Cliff Main" },
       { wordA: "Nacho Varga", wordB: "Tuco Salamanca" },
       { wordA: "HHM", wordB: "Davis & Main" },
-      { wordA: "Slippin' Jimmy", wordB: "Gene Takavic" }
+      { wordA: "Slippin' Jimmy", wordB: "Gene Takavic" },
+      { wordA: "Lalo Salamanca", wordB: "Gus Fring" },
+      { wordA: "Kim Wexler", wordB: "Francesca Liddy" },
+      { wordA: "Ignacio Varga", wordB: "Krazy-8" },
+      { wordA: "Juárez Cartel", wordB: "Madrigal Electromotive" },
+      { wordA: "Bureaux HHM", wordB: "Cabinet Solo de Jimmy" },
+      { wordA: "Zafiro Añejo", wordB: "Bouchon de Tequila" }
     ]
   },
   cyberpunk: {
@@ -285,7 +299,11 @@ export const themesData = {
       { wordA: "Cyberware", wordB: "Bioware" },
       { wordA: "Edgerunners", wordB: "Fixers" },
       { wordA: "Braindance", wordB: "Holo" },
-      { wordA: "Trauma Team", wordB: "MaxTac" }
+      { wordA: "Trauma Team", wordB: "MaxTac" },
+      { wordA: "Judy Alvarez", wordB: "Panam Palmer" },
+      { wordA: "Adam Smasher", wordB: "Goro Takemura" },
+      { wordA: "Cyberpsychose", wordB: "Surcharge Synaptique" },
+      { wordA: "Sandevistan", wordB: "Kereznikov" }
     ]
   },
   red_dead: {
@@ -297,7 +315,12 @@ export const themesData = {
       { wordA: "Revolver", wordB: "Carabine Repeater" },
       { wordA: "Saint Denis", wordB: "Valentine" },
       { wordA: "Sadie Adler", wordB: "Abigail Marston" },
-      { wordA: "Blackwater", wordB: "Armadillo" }
+      { wordA: "Blackwater", wordB: "Armadillo" },
+      { wordA: "Hosea Matthews", wordB: "Lenny Summers" },
+      { wordA: "Pinkerton", wordB: "Chasseurs de Primes" },
+      { wordA: "Chapeau d'Arthur", wordB: "Lasso en cuir" },
+      { wordA: "Camp de Horseshoe Overlook", wordB: "Camp de Clemens Point" },
+      { wordA: "Cheval Pur-sang", wordB: "Mustang Sauvage" }
     ]
   },
   gta: {
@@ -309,7 +332,12 @@ export const themesData = {
       { wordA: "Michael De Santa", wordB: "Niko Bellic" },
       { wordA: "Lester Crest", wordB: "Lamar Davis" },
       { wordA: "Ammu-Nation", wordB: "Los Santos Customs" },
-      { wordA: "Vice City", wordB: "San Andreas" }
+      { wordA: "Vice City", wordB: "San Andreas" },
+      { wordA: "Tommy Vercetti", wordB: "Claude Speed" },
+      { wordA: "Oppressor Mk II", wordB: "Jetpack" },
+      { wordA: "Braquage de Banque", wordB: "Vol de Voiture" },
+      { wordA: "Indice 5 Étoiles", wordB: "Bande d'Hélicoptères SWAT" },
+      { wordA: "Grove Street", wordB: "Ballas" }
     ]
   },
   demon_slayer: {
@@ -322,7 +350,11 @@ export const themesData = {
       { wordA: "Zenitsu", wordB: "Inosuke" },
       { wordA: "Giyu Tomioka", wordB: "Kyojuro Rengoku" },
       { wordA: "Katana du Soleil", wordB: "Sabre en bois" },
-      { wordA: "Boîte en bois", wordB: "Masque de Sanglier" }
+      { wordA: "Boîte en bois", wordB: "Masque de Sanglier" },
+      { wordA: "Akaza", wordB: "Doma" },
+      { wordA: "Shinobu Kocho", wordB: "Kanao Tsuyuri" },
+      { wordA: "Mitsuri Kanroji", wordB: "Obanai Iguro" },
+      { wordA: "Domaine des Papillons", wordB: "Château Infini" }
     ]
   },
   rock: {
@@ -334,7 +366,12 @@ export const themesData = {
       { wordA: "The Beatles", wordB: "The Rolling Stones" },
       { wordA: "Rock 'n' Roll", wordB: "Hard Rock" },
       { wordA: "Micro", wordB: "Amplificateur" },
-      { wordA: "Queen", wordB: "David Bowie" }
+      { wordA: "Queen", wordB: "David Bowie" },
+      { wordA: "AC/DC", wordB: "Guns N' Roses" },
+      { wordA: "Nirvana", wordB: "Foo Fighters" },
+      { wordA: "Batterie acoustique", wordB: "Basse 4 cordes" },
+      { wordA: "Solo de guitare", wordB: "Riff de basse" },
+      { wordA: "Concert Stade", wordB: "Festival Rock" }
     ]
   },
   metal: {
@@ -345,7 +382,13 @@ export const themesData = {
       { wordA: "Iron Maiden", wordB: "Black Sabbath" },
       { wordA: "Slayer", wordB: "Pantera" },
       { wordA: "Riff de guitare", wordB: "Double Pédale" },
-      { wordA: "System of a Down", wordB: "Slipknot" }
+      { wordA: "System of a Down", wordB: "Slipknot" },
+      { wordA: "Judas Priest", wordB: "Motörhead" },
+      { wordA: "Slipknot", wordB: "Avenged Sevenfold" },
+      { wordA: "Pogo / Moshpit", wordB: "Wall of Death" },
+      { wordA: "Rammstein", wordB: "Gojira" },
+      { wordA: "Vocal Growl", wordB: "Scream Aigu" },
+      { wordA: "Hellfest", wordB: "Wacken Open Air" }
     ]
   },
   walking_dead: {
@@ -357,7 +400,12 @@ export const themesData = {
       { wordA: "Lucille (Batte)", wordB: "L'Arbalète de Daryl" },
       { wordA: "Alexandria", wordB: "La Colline" },
       { wordA: "Carl Grimes", wordB: "Judith Grimes" },
-      { wordA: "Glenn Rhee", wordB: "Maggie Greene" }
+      { wordA: "Glenn Rhee", wordB: "Maggie Greene" },
+      { wordA: "Michonne (Katana)", wordB: "Carol Peletier" },
+      { wordA: "Le Sanctuaire", wordB: "Le Terminus" },
+      { wordA: "Morsure de Zombie", wordB: "Infection du Sang" },
+      { wordA: "Pistolet Colt Python", wordB: "Arbalète de Chasse" },
+      { wordA: "Shane Walsh", wordB: "Lori Grimes" }
     ]
   },
   youtube_francais: {
@@ -369,7 +417,12 @@ export const themesData = {
       { wordA: "GP Explorer", wordB: "Eleven All Stars" },
       { wordA: "Cyprien", wordB: "Norman" },
       { wordA: "Inoxtag", wordB: "Michou" },
-      { wordA: "Mcfly", wordB: "Carlito" }
+      { wordA: "Mcfly", wordB: "Carlito" },
+      { wordA: "Seb la Frite", wordB: "Léna Situations" },
+      { wordA: "Joyca", wordB: "Théo Babac" },
+      { wordA: "LeStudioBagel", wordB: "Golden Moustache" },
+      { wordA: "Squeezie Thread Horreur", wordB: "Vlog d'Aventure" },
+      { wordA: "Boutique de Merch", wordB: "Sponsor NordVPN" }
     ]
   },
   minecraft: {
@@ -382,7 +435,11 @@ export const themesData = {
       { wordA: "Zombie", wordB: "Squelette" },
       { wordA: "Table d'enchantement", wordB: "Alambic" },
       { wordA: "Redstone", wordB: "Lapis-lazuli" },
-      { wordA: "Ender Dragon", wordB: "Wither" }
+      { wordA: "Ender Dragon", wordB: "Wither" },
+      { wordA: "Épée en diamant", wordB: "Arc Enchanté" },
+      { wordA: "Bloc de Terre", wordB: "Bloc de Pierre (Cobblestone)" },
+      { wordA: "Cochon", wordB: "Vache" },
+      { wordA: "Villageois", wordB: "Pilleur (Pillager)" }
     ]
   },
   soulsborne: {
@@ -394,7 +451,12 @@ export const themesData = {
       { wordA: "Malenia", wordB: "Radahn" },
       { wordA: "Feu de camp (Bonfire)", wordB: "Lanterne" },
       { wordA: "Fiole d'Estus", wordB: "Fiole de sang" },
-      { wordA: "Chevalier d'Artorias", wordB: "Ludwig le Maudit" }
+      { wordA: "Chevalier d'Artorias", wordB: "Ludwig le Maudit" },
+      { wordA: "Ornstein", wordB: "Smough" },
+      { wordA: "Âme de Boss", wordB: "Rune Majeure" },
+      { wordA: "Roulaide d'esquive", wordB: "Parry au bouclier" },
+      { wordA: "Solaire d'Astora (Praise the Sun)", wordB: "Siegmeyer de Catarina" },
+      { wordA: "You Died", wordB: "Victory Achieved" }
     ]
   },
   resident_evil: {
@@ -405,7 +467,13 @@ export const themesData = {
       { wordA: "Umbrella Corporation", wordB: "Raccoon City" },
       { wordA: "Virus T", wordB: "Les Plagas" },
       { wordA: "Nemesis", wordB: "Mr. X" },
-      { wordA: "Albert Wesker", wordB: "Ada Wong" }
+      { wordA: "Albert Wesker", wordB: "Ada Wong" },
+      { wordA: "Lady Dimitrescu", wordB: "Jack Baker" },
+      { wordA: "Herbe Verte", wordB: "Herbe Rouge" },
+      { wordA: "Manoir Spencer", wordB: "Commissariat de Raccoon City (RPD)" },
+      { wordA: "Licker", wordB: "Hunter" },
+      { wordA: "Ada Wong", wordB: "Sherry Birkin" },
+      { wordA: "Spray de Premier Secours", wordB: "Munitions Magnum" }
     ]
   },
   dragon_ball: {
@@ -417,7 +485,12 @@ export const themesData = {
       { wordA: "Super Saiyan", wordB: "Ultra Instinct" },
       { wordA: "Shenron", wordB: "Porunga" },
       { wordA: "Kamehameha", wordB: "Final Flash" },
-      { wordA: "Bulma", wordB: "Chichi" }
+      { wordA: "Bulma", wordB: "Chichi" },
+      { wordA: "Piccolo", wordB: "Krillin" },
+      { wordA: "Dragon Balls", wordB: "Détecteur de Ki (Scouter)" },
+      { wordA: "Senzu (Haricot magique)", wordB: "Capsule Corp" },
+      { wordA: "Majin Buu", wordB: "Dabura" },
+      { wordA: "Fusion (Dance)", wordB: "Potalas (Boucles d'oreilles)" }
     ]
   },
   fairy_tail: {
@@ -428,7 +501,13 @@ export const themesData = {
       { wordA: "Happy", wordB: "Carla" },
       { wordA: "Fairy Tail", wordB: "Sabertooth" },
       { wordA: "Zeref", wordB: "Acnologia" },
-      { wordA: "Chasseur de Dragon", wordB: "Magie constructrice de Glace" }
+      { wordA: "Chasseur de Dragon", wordB: "Magie constructrice de Glace" },
+      { wordA: "Juvia", wordB: "Gajeel" },
+      { wordA: "Luxus", wordB: "Mirajane" },
+      { wordA: "Clé Céleste du Lion", wordB: "Clé Céleste du Taureau" },
+      { wordA: "Conseil Magique", wordB: "Guilde Noire" },
+      { wordA: "Gildarts", wordB: "Makarov" },
+      { wordA: "Marque de la Guilde", wordB: "Sceau Magique" }
     ]
   },
   snk: {
@@ -440,7 +519,12 @@ export const themesData = {
       { wordA: "Bataillon d'exploration", wordB: "Brigades spéciales" },
       { wordA: "Les Murs (Sina/Rose/Maria)", wordB: "Le sous-sol de Grisha" },
       { wordA: "Livaï Ackerman", wordB: "Erwin Smith" },
-      { wordA: "Reiner", wordB: "Bertholdt" }
+      { wordA: "Reiner", wordB: "Bertholdt" },
+      { wordA: "Titan Cuirassé", wordB: "Titan Féminin" },
+      { wordA: "Titan Marteau d'Armes", wordB: "Titan Charrette" },
+      { wordA: "Équipement Tridimensionnel", wordB: "Lances Foudroyantes" },
+      { wordA: "Sasha Blouse", wordB: "Connie Springer" },
+      { wordA: "Mahr (Marley)", wordB: "Eldia" }
     ]
   },
   interrubriques: {
@@ -451,7 +535,13 @@ export const themesData = {
       { wordA: "Goku", wordB: "Luffy" },
       { wordA: "Batman", wordB: "Iron Man" },
       { wordA: "Sherlock Holmes", wordB: "Détective Conan" },
-      { wordA: "Dumbledore", wordB: "Gandalf" }
+      { wordA: "Dumbledore", wordB: "Gandalf" },
+      { wordA: "Livaï Ackerman", wordB: "Roronoa Zoro" },
+      { wordA: "Kratos", wordB: "Guts" },
+      { wordA: "Darth Vader", wordB: "Sephiroth" },
+      { wordA: "Thanos", wordB: "Muzan Kibutsuji" },
+      { wordA: "Master Chief", wordB: "Samus Aran" },
+      { wordA: "L (Death Note)", wordB: "Conan Edogawa" }
     ]
   }
 };
